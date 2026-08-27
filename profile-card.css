@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    background-color: #e9eef3;
+}
+
+
+/* MAIN PROFILE CONTAINER */
+
+.profile-container {
+    max-width: 1400px;
+    margin: auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* LEFT SECTION */
+
+.left-sec {
+    background-color: #1E3A5F;
+    color: white;
+    padding: 40px 30px;
+}
+
+
+/* PROFILE IMAGE */
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 2px 5px 5px black;
+}
+
+
+/* NAME */
+
+#name {
+    margin-top: 20px;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    color: #f4f4f4;
+    text-shadow: 2px 2px 1px black;
+}
+
+
+/* ROLE */
+
+#role {
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    color: #f4f4f4;
+    text-shadow: 2px 2px 2px black;
+}
+
+
+/* CONTACT */
+
+.contact {
+    margin-top: 30px;
+    letter-spacing: 1px;
+    color: #f4f4f4;
+    font-size: 14px;
+}
+
+
+/* SOCIAL */
+
+.connect {
+    margin-top: 30px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #f4f4f4;
+}
+
+
+#link {
+    margin-bottom: 15px;
+}
+
+
+.connect a img {
+    height: 50px;
+    width: 50px;
+    margin: 8px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 2px black;
+    transition: transform 0.3s ease;
+}
+
+
+.connect a img:hover {
+    transform: scale(1.1);
+}
+
+
+/* RIGHT SECTION */
+
+.right-sec {
+    background-color: #f4f4f4;
+    padding: 35px;
+}
+
+
+/* CONTENT */
+
+.about {
+    text-align: justify;
+}
+
+
+.about h3 {
+    margin-bottom: 10px;
+    color: #1E3A5F;
+    font-weight: bold;
+}
+
+
+.about p {
+    line-height: 1.6;
+}
+
+
+/* EDUCATION */
+
+.education {
+    margin-top: 25px;
+}
+
+
+.education h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+
+/* SKILLS */
+
+.skill {
+    margin-top: 25px;
+}
+
+
+.skill-badge {
+    background-color: lightsalmon;
+    color: black;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+
+
+/* PROJECTS */
+
+.project {
+    margin-top: 25px;
+}
+
+
+.project h4 {
+    margin-top: 15px;
+    color: #1E3A5F;
+}
+
+
+.project ul {
+    padding-left: 25px;
+}
+
+
+.project li {
+    margin-bottom: 8px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .profile-container {
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .left-sec {
+        padding: 30px 20px;
+    }
+
+    .right-sec {
+        padding: 25px 20px;
+    }
+
+    .profile-img {
+        width: 160px;
+        height: 160px;
+    }
+
+    #name {
+        font-size: 28px;
+    }
+
+    #role {
+        font-size: 14px;
+    }
+
+    .about {
+        text-align: left;
+    }
+
+    .education h2 {
+        font-size: 19px;
+    }
+
+    .project li {
+        font-size: 15px;
+    }
+}
+
+
+/* TABLET */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .left-sec {
+        padding: 30px 20px;
+    }
+
+    .right-sec {
+        padding: 25px;
+    }
+
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    #name {
+        font-size: 25px;
+    }
+
+}

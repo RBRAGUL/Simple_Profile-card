@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Simple Profile Card</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./profile-card.css">
+</head>
+
+<body>
+
+  <main class="container-fluid py-4">
+
+    <div class="row justify-content-center profile-container">
+
+      <!-- LEFT SECTION -->
+      <div class="col-12 col-md-4 col-lg-3 left-sec">
+
+        <div class="info text-center">
+
+          <img src="./Images/RAGUL.jpeg"
+               class="img-fluid profile-img"
+               alt="RAGUL R">
+
+          <h1 id="name">Ragul R</h1>
+
+          <p id="role">Java Fullstack Developer</p>
+
+        </div>
+
+
+        <!-- CONTACT -->
+        <div class="contact mt-4">
+
+          <p>
+            <strong>Email:</strong>
+            rajiniragul787@gmail.com
+          </p>
+
+          <p>
+            <strong>Location:</strong>
+            Chennai, Tamil Nadu, India
+          </p>
+
+        </div>
+
+
+        <!-- SOCIAL LINKS -->
+        <div class="connect text-center mt-4">
+
+          <h2 id="link">Follow Me</h2>
+
+          <a href="https://www.linkedin.com/in/rb-ragul"
+             target="_blank">
+
+            <img src="./Images/linkedin-logo.webp"
+                 alt="LinkedIn">
+
+          </a>
+
+          <a href="https://github.com/RBRAGUL"
+             target="_blank">
+
+            <img src="./Images/github-logo.png"
+                 alt="GitHub">
+
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- RIGHT SECTION -->
+      <div class="col-12 col-md-8 col-lg-9 right-sec">
+
+        <div class="about">
+
+          <!-- ABOUT -->
+          <section>
+
+            <h3>About Me</h3>
+
+            <p>
+              Passionate Computer Science Engineer with a strong
+              foundation in Java Full Stack Development. I enjoy
+              building responsive web applications, solving
+              real-world problems, and continuously improving my
+              technical skills.
+            </p>
+
+          </section>
+
+
+          <!-- EDUCATION -->
+          <section class="education">
+
+            <h3>Education</h3>
+
+            <h2>B.E Computer Science and Engineering</h2>
+
+            <p>
+              Roever Engineering College, Perambalur
+            </p>
+
+            <p>
+              2022-2026 | CGPA: 8.5
+            </p>
+
+          </section>
+
+
+          <!-- SKILLS -->
+          <section class="skill">
+
+            <h3>SKILLS</h3>
+
+            <div class="d-flex flex-wrap gap-2">
+
+              <span class="badge skill-badge">Java</span>
+
+              <span class="badge skill-badge">Spring Boot</span>
+
+              <span class="badge skill-badge">HTML</span>
+
+              <span class="badge skill-badge">CSS</span>
+
+              <span class="badge skill-badge">Bootstrap</span>
+
+              <span class="badge skill-badge">JavaScript</span>
+
+              <span class="badge skill-badge">PostgreSQL</span>
+
+              <span class="badge skill-badge">Manual Testing</span>
+
+              <span class="badge skill-badge">Git</span>
+
+            </div>
+
+          </section>
+
+
+          <!-- PROJECTS -->
+          <section class="project">
+
+            <h3>PROJECTS</h3>
+
+
+            <!-- PROJECT 1 -->
+            <h4 id="project1">
+              EDUPULSE SMART LEARN
+            </h4>
+
+            <ul>
+
+              <li>
+                <strong>Academic Risk Prediction</strong> –
+                An ML-based system that analyzes students'
+                marks, attendance, and activity scores to
+                identify Low, Medium, and High academic risk
+                levels.
+              </li>
+
+              <li>
+                <strong>Personalized Learning Support</strong> –
+                Provides personalized learning recommendations,
+                performance analytics, and alerts to help
+                students improve their academic performance.
+              </li>
+
+              <li>
+                <strong>Technology & Dashboard</strong> –
+                Developed using Python, Scikit-learn,
+                FastAPI/Flask, and MySQL/PostgreSQL, with
+                role-based dashboards for Students, Faculty,
+                and Admins.
+              </li>
+
+            </ul>
+
+
+            <!-- PROJECT 2 -->
+            <h4 id="project2">
+              SIMPLE PROFILE CARD
+            </h4>
+
+            <ul>
+
+              <li>
+                Designed a personal profile card using HTML
+                and CSS.
+              </li>
+
+              <li>
+                Added profile details, skills, education,
+                and project information in a structured
+                layout.
+              </li>
+
+              <li>
+                Applied CSS styling, selectors, fonts,
+                colors, spacing, borders, and responsive
+                layout to create a clean and professional
+                design.
+              </li>
+
+            </ul>
+
+          </section>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+
+</body>
+</html>
